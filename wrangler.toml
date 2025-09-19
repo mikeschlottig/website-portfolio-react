@@ -1,0 +1,13 @@
+name = "website-portfolio-react"
+compatibility_date = "2024-09-19"
+pages_build_output_dir = "dist"
+
+[env.production]
+name = "website-portfolio-react"
+
+[env.preview]
+name = "website-portfolio-react-preview"
+
+# Environment variables for API endpoints
+[vars]
+CONTACT_ENDPOINT = "/api/portfolio-contact"
